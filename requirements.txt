@@ -1,0 +1,25 @@
+# Python 3.11 (results produced with CPython 3.11.8, Windows 11, x86-64 CPU)
+#
+# Install in two steps (see README, section "Installation"):
+#   python -m pip install -r requirements.txt
+#   python -m pip install --no-deps torchqc==1.3.0
+#
+# TorchQC 1.3.0 declares numpy>=2.0 and torch>=2.3.1 in its metadata but runs
+# with the versions below, which are the ones used for the manuscript. It must
+# therefore be installed with --no-deps, otherwise pip upgrades numpy and torch.
+#
+# Linux/macOS: the default PyPI wheel of torch 2.3.0 for Linux is the CUDA
+# build; the CPU build is obtained with
+#   python -m pip install torch==2.3.0 --index-url https://download.pytorch.org/whl/cpu
+# before installing this file.
+
+numpy==1.26.4
+scipy==1.16.1
+qutip==5.2.0
+torch==2.3.0
+matplotlib==3.10.5
+
+# runtime libraries of the Windows torch 2.3.0 wheel, pinned to the versions used
+mkl==2021.4.0 ; sys_platform == "win32"
+intel-openmp==2021.4.0 ; sys_platform == "win32"
+tbb==2021.13.1 ; sys_platform == "win32"
