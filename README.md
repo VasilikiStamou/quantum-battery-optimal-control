@@ -16,6 +16,7 @@ Section, equation, table and figure numbers refer to the manuscript.
 
 ```text
 README.md               this file
+LICENSE                 MIT license
 requirements.txt        pinned dependencies (Python 3.11)
 requirements-lock-win64.txt  complete environment used for the verification run (Windows x86-64)
 run_all.py              runs all experiments and checks the results
@@ -269,3 +270,9 @@ The package was verified on 2026-11-28 in a newly created virtual environment, i
 If you use this code, please cite the manuscript: V. Stamou, E. Paspalakis, D. Koutromanos and
 D. Stefanatos, *Fast charging of a three-level transmon quantum battery with neural-network and
 Fourier-parametrised optimal control*.
+
+## License
+
+The code and the result files in this repository are released under the MIT License; see
+[LICENSE](LICENSE). Copyright (c) 2026 Vasiliki Stamou, Emmanuel Paspalakis, Dimitris Koutromanos,
+Dionisis Stefanatos.
